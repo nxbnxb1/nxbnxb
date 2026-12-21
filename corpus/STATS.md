@@ -1,6 +1,6 @@
 # Enterprise document corpus
 
-Updated by run 49369653559 on 2026-12-14. Files are not stored in the repository:
+Updated by run 50781175400 on 2026-12-21. Files are not stored in the repository:
 `python scripts/collect_corpus.py fetch corpus/manifest.jsonl --dir corpus_files` downloads them
 from the companies' own websites (checksums verified, robots.txt honoured). Long documents are
 stored as at most 20 of their pages (scans: 5), the same pages on every fetch.
